@@ -1,0 +1,12 @@
+<resources>
+    <string name="uygulama_adi">Gözüm Üzerinde Olsun</string>
+    <string name="kamera_aciklama">Kamera. Sesli komut için çift dokunun.</string>
+    <string name="basla">Ürünü kameraya gösterin.</string>
+    <string name="tekrar_oku">Tekrar oku</string>
+    <string name="yeniden_tara">Yeniden tara</string>
+    <string name="isik_ac">Işığı aç</string>
+    <string name="isik_kapat">Işığı kapat</string>
+    <string name="sesli_komut">Sesli komut</string>
+    <string name="yardim_iste">Yardım iste</string>
+    <string name="aramayi_bitir">Aramayı bitir</string>
+</resources>

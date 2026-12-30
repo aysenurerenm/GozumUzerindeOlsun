@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Gönüllü aramasının sunucusu, ör. http://192.168.1.20:8000
+         Boş bırakılabilir: uygulamada "Yardım iste" düğmesine uzun basınca da yazılır. -->
+    <string name="sunucu_adresi" translatable="false"></string>
+</resources>

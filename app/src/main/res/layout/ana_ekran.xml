@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/kok"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/onizleme"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:contentDescription="@string/kamera_aciklama"
+        android:focusable="true" />
+
+    <org.webrtc.SurfaceViewRenderer
+        android:id="@+id/gonulluGoruntusu"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:importantForAccessibility="no"
+        android:visibility="gone" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.55"
+        android:fillViewport="true">
+
+        <TextView
+            android:id="@+id/sonuc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:focusable="true"
+            android:padding="16dp"
+            android:text="@string/basla"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+    </ScrollView>
+
+    <Button
+        android:id="@+id/yardim"
+        style="@style/Dugme"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="12dp"
+        android:layout_weight="0"
+        android:text="@string/yardim_iste" />
+
+    <LinearLayout
+        android:id="@+id/taramaDugmeleri"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:paddingHorizontal="8dp">
+        <Button android:id="@+id/tekrarOku" style="@style/Dugme" android:text="@string/tekrar_oku" />
+        <Button android:id="@+id/yenidenTara" style="@style/Dugme" android:text="@string/yeniden_tara" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/altDugmeler"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:paddingHorizontal="8dp"
+        android:paddingBottom="8dp">
+        <Button android:id="@+id/isik" style="@style/Dugme" android:text="@string/isik_ac" />
+        <Button android:id="@+id/komut" style="@style/Dugme" android:text="@string/sesli_komut" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/gonulluOl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?android:attr/selectableItemBackground"
+        android:minHeight="48dp"
+        android:text="Ben yardım edeceğim"
+        android:textAllCaps="false"
+        android:textColor="#FFD400"
+        android:textSize="16sp" />
+</LinearLayout>
