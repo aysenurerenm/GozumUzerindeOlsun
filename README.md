@@ -12,7 +12,7 @@ Uygulamanın yetmediği yerde kullanıcı bir gönüllüyle görüntülü görü
 - **Barkoddan bilgi alır:** İnternet varsa ürün adı, içindekiler ve alerjen bilgisini Open Food Facts'ten sorar.
 - **Sesle yönetilir:** Uygulama açıkken komutları dinler. TalkBack ekran okuyucusu düşünülerek tasarlanmıştır.
 - **Karanlıkta ışığı açar:** Ortam karanlıksa telefonun ışığını yakar ve bunu söyler.
-- **Gönüllüye bağlar:** "Yardım iste" denince aynı ağdaki gönüllünün telefonunu bulur ve görüntülü görüşme başlatır.
+- **Gönüllüye bağlar:** "Yardım iste" denince gönüllünün telefonunu bulur ve görüntülü görüşme başlatır (bu sürümde şimdilik yalnızca aynı ağda).
 
 ## Gerekenler
 
