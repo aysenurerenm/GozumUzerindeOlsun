@@ -129,11 +129,6 @@ Bu bölümün testleri: `core/src/test/kotlin/tr/gozumuzerinde/core/CekirdekTest
 | `app/src/main/res/values/` | Yazılar, renkler ve stiller |
 | `app/build.gradle.kts` | Uygulama sürümü ve kullanılan kütüphaneler |
 
-## Kaynak koddan derleme
-
-1. Android Studio'da **File > Open** ile proje klasörünü açın ve Gradle eşitlemesinin bitmesini bekleyin.
-2. APK için Android Studio'nun terminalinde `.\gradlew :app:assembleDebug` yazın. Çıktı: `app/build/outputs/apk/debug/app-debug.apk`
-3. Testler için: `.\gradlew :core:test`
 
 ## Gizlilik
 
