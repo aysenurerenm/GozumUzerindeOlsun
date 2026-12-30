@@ -2,7 +2,7 @@
 
 Görme engelli kullanıcıların market ürünlerini tek başına tanıyabilmesi için hazırlanmış bir Android uygulaması.
 Ürün telefonun arka kamerasına tutulur; uygulama önce ürünün adını ve markasını, sonra son tüketim tarihini sesli söyler.
-Uygulamanın yetmediği yerde kullanıcı, aynı ağdaki bir gönüllüyle görüntülü görüşebilir.
+Uygulamanın yetmediği yerde kullanıcı bir gönüllüyle görüntülü görüşebilir. Bu sürümde sunucu kiralanmadığı için görüşme şimdilik yalnızca aynı ağdaki iki telefon arasında çalışır; sonraki sürümde internet üzerinden uzaktaki gönüllülere de bağlanması planlanmaktadır.
 
 ## Neler yapar?
 
